@@ -3,12 +3,12 @@ pirate intelligent agent
 
 # Pirate Intelligent Agent (Deep Q-Learning)
 
-This repository contains the Jupyter Notebook (`Alley_Valari_ProjectTwo.ipynb`) and supporting environment files for the Pirate Intelligent Agent project, demonstrating how deep reinforcement learning and neural networks can be applied to autonomous navigation and sequential decision-making[cite: 1].
+This repository contains the Jupyter Notebook (`Alley_Valari_ProjectTwo.ipynb`) and supporting environment files for the Pirate Intelligent Agent project, demonstrating how deep reinforcement learning and neural networks can be applied to autonomous navigation and sequential decision-making.
 
 ## Project Overview & Code Attribution
 
-* **Provided Scaffolding:** The course package (`pirate-intelligent-agent.zip`) supplied the environment and replay infrastructure—specifically `TreasureMaze.py` (maze state, actions, rewards, and `completion_check` validation), `GameExperience.py` (experience replay buffer), `requirements.txt`, and the Codio notebook workspace (`TreasureHuntGame.ipynb` / `Alley_Valari_ProjectTwo.ipynb`)[cite: 1]. Those underlying `.py` modules were left unmodified so evaluation remained reproducible against the reference environment.
-* **Authored Code & Experiments:** Inside `Alley_Valari_ProjectTwo.ipynb`, I implemented and tuned the Deep Q-Network (DQN) training workflow—including the `qtrain` loop, `target_model` synchronization (`target_update_freq`), replay sampling (`max_memory`, `data_size`), epsilon-greedy exploration (`epsilon`), and convergence tracking (`win_rate`)—alongside model evaluation, training diagnostics, and notebook export artifacts[cite: 1].
+* **Provided Scaffolding:** The course package (`pirate-intelligent-agent.zip`) supplied the environment and replay infrastructure—specifically `TreasureMaze.py` (maze state, actions, rewards, and `completion_check` validation), `GameExperience.py` (experience replay buffer), `requirements.txt`, and the Codio notebook workspace (`TreasureHuntGame.ipynb` / `Alley_Valari_ProjectTwo.ipynb`). Those underlying `.py` modules were left unmodified so evaluation remained reproducible against the reference environment.
+* **Authored Code & Experiments:** Inside `Alley_Valari_ProjectTwo.ipynb`, I implemented and tuned the Deep Q-Network (DQN) training workflow—including the `qtrain` loop, `target_model` synchronization (`target_update_freq`), replay sampling (`max_memory`, `data_size`), epsilon-greedy exploration (`epsilon`), and convergence tracking (`win_rate`)—alongside model evaluation, training diagnostics, and notebook export artifacts.
 
 ## Reflection
 
